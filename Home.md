@@ -1,6 +1,9 @@
-Welcome to the Vaccination-Social-Media wiki!
+###Welcome to the Vaccination Social Media Data Analytics wiki!
 
-####Definitions for  <a href="https://rjshanahan.shinyapps.io/shiny_ripenearme01" target="_blank">interactive social media text analytics visualisation</a>
+This page contains reference information for the various analyses undertaken as part text analytics research into the vaccination debate within social media. The main repository <a href="https://github.com/rjshanahan/Vaccination-Social-Media" target="_blank">code repository is available here.</a>
+
+####Definitions for  <a href="https://rjshanahan.shinyapps.io/shinyapp_vaccine_01" target="_blank">interactive vaccination social media text analytics visualisations.</a>
+
 |Attribute										| Description                  | Visualisation Use  |
 |:---------------------------------------------------|:-------|:---------------------|
 |sentiment   							| Natural language processing was used to determine the overall *sentiment* of the post - was it *positive, negative or neutral*	| ```colouring```	  |
@@ -12,7 +15,7 @@ Welcome to the Vaccination-Social-Media wiki!
 |posts					| the total number of *posts* by user or hashtag	| ```y-axis```	  |
 |twitter					| the post source	| ```filter```	  |
 |facebook					| the post source	| ```filter```	  |
-|twitter_ripenearme				| the post source - specifically when retrieved from the @RipeNearMe Twitter account - this includes retweets from other users	| ```filter```	  |
+|other				| the post source - specifically from blogs	| ```filter```	  |
 Note: sentiment and subjectivity analysis was undertaken using the <a href="http://aylien.com/" target="_blank">Python API from Aylien </a>
 
 ![Aylien](http://aylien.com/images/graph.png)
